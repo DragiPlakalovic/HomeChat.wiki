@@ -1,7 +1,8 @@
 <h1>Welcome to the SEG2105_Project wiki!</h1>
-<p>I am very happy to see your interest in my final project for Introduction to Software Engineering course taught by Dr. Timothy Lethbridge at the University of Ottawa! For my final project in the course, I chose to implement Simple Chat program as a GUI oriented program. Simple Chat relies on <i>Object Server-Client Framework</i></p>
+<p>I am very happy to see your interest in my final project for Introduction to Software Engineering course taught by Dr. Timothy Lethbridge at the University of Ottawa! For my final project in the course, I chose to implement Simple Chat program as a GUI oriented program. Simple Chat relies on <i>Object Server-Client Framework.</i> Originally, the program had server and client consoles. Since users are more comfortable using Graphical programs over console-based, the goal of my project is to provide an effective GUI version of Simple Chat</p>
 
 <h2>Software architecture description</h2>
+<p>Simple Chat uses Client-Server architecture. Before the actual use. </p> 
 
 <pre>
 What should description contain
