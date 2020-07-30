@@ -1,4 +1,5 @@
-Welcome to the SEG2105_Project wiki!
+<h1>Welcome to the SEG2105_Project wiki!</h1>
+<p>I am very happy to see your interest in my final project for Introduction to Software Engineering course taught by Dr. Timothy Lethbridge at the University of Ottawa!</p>
 
 <pre>
 What should description contain
@@ -7,3 +8,4 @@ Where to find the important aspects of your system in the repository, and what e
 At least one design diagram (class diagram, state diagram, package diagram, component diagram, etc.). Code generation from the diagram is optional, but encouraged, and will result in bonus marks. If you include a class or state diagram, use a tool such as Umple to create it; don't draw by hand, and include any textual original for the diagram even if you are not generating the code for the system from the diagram.
 Hints on how to modify the system to add new features
 </pre>
+
