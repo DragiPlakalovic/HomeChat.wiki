@@ -1,1 +1,9 @@
 Welcome to the SEG2105_Project wiki!
+
+<pre>
+What should description contain
+Any architecture patterns or frameworks you have used
+Where to find the important aspects of your system in the repository, and what each of these does
+At least one design diagram (class diagram, state diagram, package diagram, component diagram, etc.). Code generation from the diagram is optional, but encouraged, and will result in bonus marks. If you include a class or state diagram, use a tool such as Umple to create it; don't draw by hand, and include any textual original for the diagram even if you are not generating the code for the system from the diagram.
+Hints on how to modify the system to add new features
+</pre>
