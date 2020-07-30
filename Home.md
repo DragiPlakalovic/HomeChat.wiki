@@ -1,7 +1,7 @@
 <h1>Welcome to the SEG2105_Project wiki!</h1>
 <p>I am very happy to see your interest in my final project for Introduction to Software Engineering course taught by Dr. Timothy Lethbridge at the University of Ottawa! For my final project in the course, I chose to implement Simple Chat program as a GUI oriented program. Simple Chat relies on <i>Object Server-Client Framework</i></p>
 
-<h2>Software
+<h2>Software architecture description</h2>
 
 <pre>
 What should description contain
