@@ -39,4 +39,67 @@ At least one design diagram (class diagram, state diagram, package diagram, comp
 </pre>
 
 <h2>Test cases</h2>
+<p>
+Name: First test case
+Procedure: Start server at 5555
+Expected: Server starts with the message
+</p>
+<p>
+Name: Second test case
+Procedure: Start server at 5555. Send a message to the clients
+Expected: Clients and the user who is controlling the server should see the message sent
+</p>
+<p>
+Name: Third test case
+Procedure: Start client. Login the user with name: blab
+Expected: ClientGUI should sprang up to life with words: logged in!
+</p>
+<p>
+Name: Fourth test case
+Procedure: Start client. Send a message to other users on the network
+Expected: All clients (including you) and the server should see your message
+</p>
 
+<p>
+Name: Fifth test case
+Procedure: Start the client. Try to logout using Logout option in the menu
+Expected: Client quietly announces that user has logged off.
+</p>
+
+<p>
+Name: Sixth test case
+Procedure: Start the server. Try to shut off the server using stop listening option from the menu
+Expected: Server should respond that it is no longer listening for new connections. Clients would report an error if they try to communicate
+with the server that is no longer listening
+</p>
+
+<p>
+Name: Seventh test case
+Procedure: Start and logoff your client. Use logoff option from the menu
+Expected: You should not see any replies from others and the server
+</p>
+
+<h3>Compiling info</h3>
+<p>
+This is from Assigment 1 Teams page. Written by Dr. Timothy Lethbridge
+<pre>
+From the 'code' directory, r
+javac ocsf/*/*.java
+then from the SimpleChat1 directory run
+javac -classpath ../../code EchoServer.java
+This is for Mac and Linux; In Windows, reverse the slashes, so / becomes\
+ 
+To compile everything in SimpleChat1 you need to do
+ 
+javac -classpath ../../code *.java client/*.java common/*.java
+Run ServerGUI: How do you run ServerGUI
+
+ 
+For Linux and Mac. Assuming you have compiled using the classpath to OCSF, you also need to run using a classpath that points to the same files, and also to the current directory: Thus, on Mac or Linux,
+java -classpath '../../code:.' ServerGUI
+ 
+On WIndows the following has been shown to work
+java -classpath ..\..\code;. ServerGUI
+
+Use the same command, but substitute ClientGUI for ServerGUI. Please refer to the video attached for use
+</p>
