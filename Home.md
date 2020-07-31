@@ -5,6 +5,9 @@
 
 <h2>Requirements</h2>
 <ol>
+  <li>
+    User starts the server with following IP: localhost; and port: 5555
+  </li>
 </ol>
 
 <pre>
