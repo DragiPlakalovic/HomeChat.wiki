@@ -13,7 +13,7 @@
 <p>My Simple Chat project uses Client-Server architecture pattern. Server program starts to listen at the user-defined port for any incoming connections. Server accepts connection requests from the clients; receives messages from one client; sends messages to all clients connected; and handles disconnections. This pattern is known as Peer-to-Peer pattern. On the other hand, clients will initiate the connections; send and receive messages; and disconnect from the server.</p>
 
 <h3>Organization of the project</h3>
-<p>The important aspect of the project is the Object Client Server Framework. Currently, Simple Chat is using AbstractServer, AbstractClient, and ConnectionToClient classes. All three and other unused classes of OCSF are located in <pre>ocsf/</pre> folder.</p>
+<p>The important aspect of the project is the Object Client Server Framework. Currently, Simple Chat is using AbstractServer, AbstractClient, and ConnectionToClient classes. All three and other unused classes of OCSF are located in <i>ocsf</i> folder. To access full documentation for OCSF, please follow <a href="http://www.site.uottawa.ca/school/research/lloseng/supportMaterial/ocsf/doc/">this link</a></p>
 
 <pre>
 What should description contain
