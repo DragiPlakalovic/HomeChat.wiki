@@ -1,8 +1,6 @@
 <h1>Welcome to the SEG2105_Project wiki!</h1>
 <p>I am very happy to see your interest in my final project for Introduction to Software Engineering course taught by Dr. Timothy Lethbridge at the University of Ottawa! For my final project in the course, I chose to implement Simple Chat program as a GUI oriented program. Simple Chat relies on <i>Object Server-Client Framework.</i> Originally, the program had server and client consoles. Since users are more comfortable using Graphical programs over console-based, the goal of my project is to provide an effective GUI version of Simple Chat</p>
 
-<h2>Software architecture description</h2>
-
 <h2>Requirements</h2>
 <ol>
   <li>
@@ -13,6 +11,9 @@
 <h2>Software architecture</h2>
 <h3>Description of operation and types of patterns used</h3>
 <p>My Simple Chat project uses Client-Server architecture pattern. Server program starts to listen at the user-defined port for any incoming connections. Server accepts connection requests from the clients; receives messages from one client; sends messages to all clients connected; and handles disconnections. This pattern is known as Peer-to-Peer pattern. On the other hand, clients will initiate the connections; send and receive messages; and disconnect from the server.</p>
+
+<h3>Organization of the project</h3>
+<p>The important aspect of the project is the Object Client Server Framework. Currently, Simple Chat is using AbstractServer, AbstractClient, and ConnectionToClient classes. All three and other unused classes of OCSF are located in <pre>ocsf/</pre> folder.</p>
 
 <pre>
 What should description contain
